@@ -8,7 +8,7 @@ ssh -p 2220 bandit0@bandit.labs.overthewire.org
 cat readme
 
 Skills learned: basic SSH, cat, ls.
-Next password: [PASSWORD] 
+Next password: [ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5lf] 
 
 
 -
@@ -22,7 +22,7 @@ ls
 cat ./-
 
 Technique: Use ./- to avoid interpreting - as stdin.
-Next password: [PASSWORD] 
+Next password: [263JGJPfgU6LtdEvgfWU1XP5yac29mFx] 
 
 
 ---
@@ -35,7 +35,7 @@ ssh -p 2220 bandit2@...
 cat "spaces in this filename"
 
 Technique: Quoting or escaping spaces.
-Next password: [PASSWORD] 
+Next password: [MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx] 
 
 
 ---
@@ -50,7 +50,7 @@ ls -a
 cat .hidden
 
 Technique: ls -a reveals hidden files.
-Next password: [PASSWORD] 
+Next password: [2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ] 
 
 
 ---
@@ -65,7 +65,7 @@ file ./*
 cat ./-file07
 
 Skills: file helps identify readable files.
-Next password: [PASSWORD] 
+Next password: [4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw] 
 
 
 ---
@@ -80,7 +80,7 @@ find . -type f -readable ! -executable -size 1033c
 cat path/to/file
 
 Skill: find with multiple filters.
-Next password: [PASSWORD] 
+Next password: [HWasnPhtq9AVKe0dmk45nxy20cvUa6EG] 
 
 
 ---
@@ -94,7 +94,7 @@ find / -user bandit7 -group bandit6 -size 33c 2>/dev/null
 cat /var/lib/dpkg/info/bandit7.password
 
 Technique: Searching entire filesystem and filtering errors.
-Next password: [PASSWORD] 
+Next password: [morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj] 
 
 
 ---
@@ -107,7 +107,7 @@ ssh -p 2220 bandit7@...
 grep "millionth" data.txt
 
 Skill: grep string matching.
-Next password: [PASSWORD] 
+Next password: [dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc] 
 
 
 ---
@@ -120,7 +120,7 @@ ssh -p 2220 bandit8@...
 sort data.txt | uniq -u
 
 Skill: Data sorting + unique filter.
-Next password: [PASSWORD] 
+Next password: [4CKMh1JI91bUIZZPXDqGanal4xvAg0JM] 
 
 
 ---
@@ -133,7 +133,7 @@ ssh -p 2220 bandit9@...
 strings data.txt | grep '^='
 
 Skill: strings extracts human-readable parts.
-Next password: [PASSWORD] 
+Next password: [FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey] 
 
 
 ---
@@ -146,7 +146,7 @@ ssh -p 2220 bandit10@...
 base64 -d data.txt
 
 Skill: Base64 decoding.
-Next password: [PASSWORD] 
+Next password: [dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr] 
 
 
 ---
@@ -159,7 +159,7 @@ ssh -p 2220 bandit11@...
 tr 'A-Za-z' 'N-ZA-Mn-za-m' < data.txt
 
 Skill: Text translation.
-Next password: [PASSWORD] 
+Next password: [7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4] 
 
 
 ---
@@ -168,7 +168,7 @@ Next password: [PASSWORD]
 
 Goal: Convert hex dump, decompress repeatedly.
 Technique: Tools like xxd, gunzip, tar, etc., to reverse encode/compress chains.
-Next password: [PASSWORD] 
+Next password: [FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn] 
 
 
 ---
@@ -179,7 +179,7 @@ Goal: SSH using private key.
 
 ssh -i sshkey.private -p 2220 bandit14@...
 
-Next password: [PASSWORD] 
+Next password: [MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS] 
 
 
 ---
@@ -188,7 +188,7 @@ Next password: [PASSWORD]
 
 Goal: Connect to a specific TCP port and read password.
 Skill: Basic networking (telnet/netcat) — interactive connection to localhost on given port.
-Next password: [PASSWORD] 
+Next password: [8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo] 
 
 
 ---
@@ -197,7 +197,7 @@ Next password: [PASSWORD]
 
 Goal: SSL connection to localhost.
 Skill: openssl s_client -connect localhost:port to retrieve data.
-Next password: [PASSWORD] 
+Next password: [kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx] 
 
 
 ---
@@ -206,7 +206,7 @@ Next password: [PASSWORD]
 
 Goal: Use nmap to find ports/services and connect SSL.
 Skill: Port scanning and secure connection.
-Next password: [PASSWORD] 
+Next password: [EReVavePLFHtFlFsjn3hyzMlvSuSAcRD] 
 
 
 ---
@@ -219,7 +219,7 @@ ssh -p 2220 bandit17@...
 diff passwords.old passwords.new
 
 Skill: diff identifies changed lines.
-Next password: [PASSWORD] 
+Next password: [x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO] 
 
 
 ---
@@ -231,7 +231,7 @@ Goal: Bypass logout script via remote command.
 ssh bandit18@... "cat readme"
 
 Skill: Remote SSH execution of commands.
-Next password: [PASSWORD] 
+Next password: [cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8] 
 
 
 ---
@@ -243,7 +243,7 @@ Goal: Use setuid binary.
 ./bandit20-do cat /etc/bandit_pass/bandit20
 
 Skill: Understanding SUID permission to run command as another user.
-Next password: [PASSWORD] 
+Next password: [0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO] 
 
 
 ---
@@ -253,7 +253,7 @@ Next password: [PASSWORD]
 Goal: Run provided binary that accepts connection + password to pass to next.
 
 Skill: Networking, sockets, listening with netcat/tmux simultaneous processes.
-Next password: [PASSWORD] 
+Next password: [EeoULMCra2q0dSkYj561DX7s1CpBuOBt] 
 
 
 ---
@@ -265,7 +265,7 @@ Goal: Read cron entries.
 cat /etc/cron.d/cronjob_bandit22
 
 Skill: Understand scheduled tasks writing password to /tmp.
-Next password: [PASSWORD] 
+Next password: [tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q] 
 
 
 ---
@@ -275,7 +275,7 @@ Next password: [PASSWORD]
 Goal: Cron script uses md5 hash to echo password into /tmp.
 
 Skill: Scripting + md5sum usage.
-Next password: [PASSWORD] 
+Next password: [0Zf11ioIjMVN551jX3CmStKLYqjk54Ga] 
 
 
 ---
@@ -285,7 +285,7 @@ Next password: [PASSWORD]
 Goal: Write script to be executed by cron.
 
 Skill: Bash scripting to read root password into tmp.
-Next password: [PASSWORD] 
+Next password: [gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8] 
 
 
 ---
@@ -295,7 +295,7 @@ Next password: [PASSWORD]
 Goal: Brute-force numeric pin with network service.
 
 Skill: Looping + netcat brute force.
-Next password: [PASSWORD] 
+Next password: [iCi86ttT4KSNe1armKiwbQNmB3YJP3q4] 
 
 
 ---
@@ -305,7 +305,7 @@ Next password: [PASSWORD]
 Goal: Use non-standard shell to access vim.
 
 Skill: Vim trickery to open another shell and read password file.
-Next password: [PASSWORD] 
+Next password: [s0773xxkk0MXfdqOfPRVr9L3jJBUOgCZ] 
 
 
 ---
@@ -315,7 +315,7 @@ Next password: [PASSWORD]
 Goal: Escape environment then use setuid to read password.
 
 Skill: Shell escape + privilege execution.
-Next password: [PASSWORD] 
+Next password: [upsNCc7vzaRDx6oZC6GiR6ERwe1MowGB] 
 
 
 ---
@@ -325,7 +325,7 @@ Next password: [PASSWORD]
 Goal: Clone git repo, inspect files for password.
 
 Skill: Git clone over SSH.
-Next password: [PASSWORD] 
+Next password: [Yz9IpL0sBcCeuG7m9uQFt8ZNpS4HZRcN] 
 
 
 ---
@@ -335,8 +335,10 @@ Next password: [PASSWORD]
 Goal: Use Git history, branches, tags to find passwords.
 
 Skill: Git log, git branch, git show, git tag.
-Next passwords: [PASSWORD] 
-
+Next passwords: [4pT1t5DENaYuqnqvadYs1oE4QLCdjmJ7]
+                [qp30ex3VLz5MDG1n91YowTv4Q8l7CDZL]
+                [fb5S2xb7bRyFmAvQYQGEqsbhVyJqhnDy]
+                [3O9RfhqyAlVBEZpVb6LYStshZoqoSx5K]
 
 ---
 
@@ -345,7 +347,7 @@ Next passwords: [PASSWORD]
 Goal: Escape uppercase shell using variable $0 and read password.
 
 Skill: Special shell variables + cat /etc/bandit_pass.
-Next password: [PASSWORD] 
+Next password: [tQdtbs5D5i2vJwkO8mEyYEyTL8izoeJ0] 
 
 
 ---
